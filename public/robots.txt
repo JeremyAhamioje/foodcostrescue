@@ -1,0 +1,8 @@
+# DEVELOPMENT — blocking all crawlers while the project is being validated.
+# AT LAUNCH: replace the two lines below with:
+#   User-agent: *
+#   Allow: /
+User-agent: *
+Disallow: /
+
+Sitemap: https://foodcostrescue.com/sitemap.xml

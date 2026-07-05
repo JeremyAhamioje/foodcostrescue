@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --brand: #059669;
+    --brand-dark: #065f46;
+    --accent: #14b8a6;
+
+    /* Theme tokens — "R G B" triplets consumed via rgb(var(--x) / <alpha>) */
+    --canvas: 248 250 252; /* slate-50 */
+    --surface: 255 255 255; /* white */
+    --ink: 15 23 42; /* slate-900 — primary text */
+    --ink-soft: 51 65 85; /* slate-700 */
+    --ink-muted: 100 116 139; /* slate-500 */
+    --ink-faint: 148 163 184; /* slate-400 */
+    --hairline: 203 213 225; /* slate-300 — hairlines / rails */
+  }
+
+  .dark {
+    --canvas: 2 6 23; /* slate-950 */
+    --surface: 15 23 42; /* slate-900 */
+    --ink: 241 245 249; /* slate-100 */
+    --ink-soft: 203 213 225; /* slate-300 */
+    --ink-muted: 148 163 184; /* slate-400 */
+    --ink-faint: 100 116 139; /* slate-500 */
+    --hairline: 51 65 85; /* slate-700 */
+    color-scheme: dark;
+  }
+
+  /* Inverts the theme locally — dark band in light mode, light band in dark mode */
+  .section-invert {
+    --canvas: 2 6 23;
+    --surface: 15 23 42;
+    --ink: 241 245 249;
+    --ink-soft: 203 213 225;
+    --ink-muted: 148 163 184;
+    --ink-faint: 100 116 139;
+    --hairline: 51 65 85;
+  }
+  .dark .section-invert {
+    --canvas: 248 250 252;
+    --surface: 255 255 255;
+    --ink: 15 23 42;
+    --ink-soft: 51 65 85;
+    --ink-muted: 100 116 139;
+    --ink-faint: 148 163 184;
+    --hairline: 203 213 225;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+
+  body {
+    @apply bg-canvas text-ink font-sans antialiased;
+  }
+
+  ::selection {
+    background: rgba(5, 150, 105, 0.16);
+    color: #0f172a;
+  }
+
+  /* Consistent focus ring for keyboard users */
+  :focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 2px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply tracking-tight text-ink;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-[1360px] px-5 sm:px-8;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.16em] text-ink-muted;
+  }
+
+  /* Ash eyebrow label — no pill, no border (Deel-style) */
+  .section-label {
+    @apply mb-4 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-ink-muted;
+  }
+
+  /* Premium card base */
+  .card-premium {
+    @apply border border-hairline/70 bg-surface shadow-card;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-brand-700 via-brand-600 to-teal-500 bg-clip-text text-transparent;
+  }
+
+  .link-underline {
+    @apply relative inline-flex items-center gap-1.5 font-semibold text-brand-700 transition-colors hover:text-brand-800;
+  }
+}
+
+@layer utilities {
+  .bg-mask-fade {
+    -webkit-mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+    mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+  }
+  .glass {
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  .dark .glass {
+    background: rgba(15, 23, 42, 0.72);
+  }
+}

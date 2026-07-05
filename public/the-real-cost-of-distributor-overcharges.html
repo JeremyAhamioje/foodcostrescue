@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <title>The real cost of distributor overcharges — foodcostrescue research</title>
+    <meta
+      name="description"
+      content="How restaurant food distributors quietly overcharge — price creep, lapsed contract rates, unapplied rebates, and phantom fees — and what the leakage actually costs. A sourced breakdown."
+    />
+    <link rel="canonical" href="https://foodcostrescue.com/the-real-cost-of-distributor-overcharges.html" />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="foodcostrescue" />
+    <meta property="og:title" content="The real cost of distributor overcharges" />
+    <meta
+      property="og:description"
+      content="Price creep, lapsed contract rates, unapplied rebates, and phantom fees — how the money leaks out of restaurant invoices, and what it adds up to. A sourced breakdown."
+    />
+    <meta property="og:url" content="https://foodcostrescue.com/the-real-cost-of-distributor-overcharges.html" />
+    <meta property="og:image" content="https://res.cloudinary.com/dz6kxumoo/image/upload/v1783290609/5e6c15798684ab0afbf869f884dd986c_a2qfda.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The real cost of distributor overcharges" />
+    <meta
+      name="twitter:description"
+      content="How restaurant distributors quietly overcharge — and what the leakage actually costs. A sourced breakdown."
+    />
+    <meta name="twitter:image" content="https://res.cloudinary.com/dz6kxumoo/image/upload/v1783290609/5e6c15798684ab0afbf869f884dd986c_a2qfda.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      // Match the main site's theme before paint to avoid a flash.
+      try {
+        var t = localStorage.getItem('theme')
+        var dark = t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)
+        document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light')
+      } catch (e) {}
+    </script>
+
+    <!-- Article structured data for SEO -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "The real cost of distributor overcharges",
+        "description": "How restaurant food distributors quietly overcharge — price creep, lapsed contract rates, unapplied rebates, and phantom fees — and what the leakage actually costs.",
+        "image": "https://res.cloudinary.com/dz6kxumoo/image/upload/v1783290609/5e6c15798684ab0afbf869f884dd986c_a2qfda.jpg",
+        "author": { "@type": "Organization", "name": "foodcostrescue" },
+        "publisher": { "@type": "Organization", "name": "foodcostrescue" },
+        "mainEntityOfPage": "https://foodcostrescue.com/the-real-cost-of-distributor-overcharges.html"
+      }
+    </script>
+
+    <style>
+      :root {
+        --canvas: #f8fafc;
+        --surface: #ffffff;
+        --ink: #0f172a;
+        --ink-soft: #334155;
+        --ink-muted: #64748b;
+        --ink-faint: #94a3b8;
+        --hairline: #cbd5e1;
+        --brand: #059669;
+        --brand-ink: #047857;
+        --brand-wash: #ecfdf5;
+        --red: #dc2626;
+      }
+      [data-theme='dark'] {
+        --canvas: #020617;
+        --surface: #0f172a;
+        --ink: #f1f5f9;
+        --ink-soft: #cbd5e1;
+        --ink-muted: #94a3b8;
+        --ink-faint: #64748b;
+        --hairline: #334155;
+        --brand: #10b981;
+        --brand-ink: #34d399;
+        --brand-wash: rgba(16, 185, 129, 0.1);
+        --red: #f87171;
+      }
+
+      * { box-sizing: border-box; }
+      html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+      body {
+        margin: 0;
+        background: var(--canvas);
+        color: var(--ink);
+        font-family: 'Geist', ui-sans-serif, system-ui, -apple-system, sans-serif;
+        line-height: 1.65;
+      }
+      a { color: inherit; }
+      img { max-width: 100%; display: block; }
+
+      .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+
+      /* Top bar */
+      .topbar {
+        position: sticky; top: 0; z-index: 20;
+        background: color-mix(in srgb, var(--canvas) 82%, transparent);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid color-mix(in srgb, var(--hairline) 70%, transparent);
+      }
+      .topbar-inner {
+        max-width: 1080px; margin: 0 auto; padding: 14px 20px;
+        display: flex; align-items: center; justify-content: space-between;
+      }
+      .brand { font-weight: 800; font-size: 19px; letter-spacing: -0.01em; text-decoration: none; color: var(--ink); }
+      .btn {
+        display: inline-flex; align-items: center; gap: 8px;
+        background: var(--brand); color: #fff; text-decoration: none;
+        font-weight: 600; font-size: 15px; padding: 11px 20px; border: 0;
+        transition: background .2s ease;
+      }
+      .btn:hover { background: var(--brand-ink); }
+      .btn svg { width: 16px; height: 16px; }
+
+      /* Header */
+      header.article { padding: 56px 0 8px; }
+      .eyebrow {
+        text-transform: uppercase; letter-spacing: 0.18em; font-size: 12px;
+        font-weight: 600; color: var(--ink-muted); margin: 0 0 18px;
+      }
+      h1 {
+        font-size: clamp(2rem, 5vw, 3rem); line-height: 1.08; letter-spacing: -0.02em;
+        font-weight: 800; margin: 0 0 20px; text-wrap: balance;
+      }
+      .dek { font-size: 1.2rem; color: var(--ink-muted); margin: 0 0 24px; }
+      .meta { font-size: 14px; color: var(--ink-faint); display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+      .meta .dot { width: 3px; height: 3px; background: var(--ink-faint); }
+
+      .hero-img { margin: 32px 0 8px; border: 1px solid var(--hairline); }
+      .hero-img img { width: 100%; height: clamp(220px, 42vw, 420px); object-fit: cover; }
+      figcaption { font-size: 13px; color: var(--ink-faint); margin-top: 10px; }
+
+      /* Body */
+      article { padding: 16px 0 40px; }
+      article p { font-size: 1.08rem; margin: 0 0 22px; }
+      article h2 {
+        font-size: 1.6rem; line-height: 1.2; letter-spacing: -0.01em; font-weight: 700;
+        margin: 52px 0 18px; text-wrap: balance;
+      }
+      article h3 { font-size: 1.2rem; font-weight: 700; margin: 32px 0 10px; }
+      article a.src { color: var(--brand-ink); text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; font-weight: 500; }
+      article a.src:hover { color: var(--brand); }
+      strong { font-weight: 700; }
+
+      ul.clean { list-style: none; padding: 0; margin: 0 0 22px; }
+      ul.clean li { position: relative; padding-left: 26px; margin-bottom: 14px; font-size: 1.06rem; }
+      ul.clean li::before {
+        content: ''; position: absolute; left: 0; top: 10px;
+        width: 8px; height: 8px; background: var(--brand);
+      }
+
+      /* Stat cards */
+      .stats { display: grid; gap: 14px; grid-template-columns: repeat(3, 1fr); margin: 30px 0; }
+      .stat { background: var(--surface); border: 1px solid var(--hairline); padding: 20px 18px; }
+      .stat .n { font-size: 1.9rem; font-weight: 800; letter-spacing: -0.02em; color: var(--brand-ink); font-variant-numeric: tabular-nums; }
+      .stat .l { font-size: 13px; color: var(--ink-muted); margin-top: 6px; line-height: 1.4; }
+      @media (max-width: 620px) { .stats { grid-template-columns: 1fr; } }
+
+      /* Pull quote / callout */
+      .callout {
+        background: var(--brand-wash); border-left: 3px solid var(--brand);
+        padding: 20px 22px; margin: 30px 0; font-size: 1.12rem; color: var(--ink-soft);
+      }
+      .callout strong { color: var(--ink); }
+
+      /* Worked example table */
+      .exwrap { overflow-x: auto; margin: 24px 0; }
+      table.ex { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 420px; }
+      table.ex th, table.ex td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--hairline); }
+      table.ex th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-faint); font-weight: 600; }
+      table.ex td.num { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+      table.ex tr.total td { border-top: 2px solid var(--ink); border-bottom: 0; font-weight: 800; }
+      table.ex tr.total td.num { color: var(--brand-ink); }
+
+      .note { font-size: 13px; color: var(--ink-faint); font-style: italic; }
+
+      /* End CTA */
+      .endcta { background: var(--surface); border: 1px solid var(--hairline); padding: 34px; margin: 48px 0 0; text-align: center; }
+      .endcta h2 { margin: 0 0 12px; }
+      .endcta p { color: var(--ink-muted); margin: 0 0 22px; }
+
+      /* Sources */
+      .sources { border-top: 1px solid var(--hairline); margin-top: 56px; padding-top: 28px; }
+      .sources h2 { font-size: 1.15rem; margin: 0 0 16px; }
+      .sources ol { margin: 0; padding-left: 20px; }
+      .sources li { font-size: 14px; color: var(--ink-muted); margin-bottom: 12px; line-height: 1.5; }
+      .sources a { color: var(--brand-ink); text-decoration: underline; word-break: break-word; }
+
+      footer.site { border-top: 1px solid var(--hairline); margin-top: 48px; }
+      footer.site .wrap { padding-top: 28px; padding-bottom: 40px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 14px; color: var(--ink-faint); }
+      footer.site a { color: var(--ink-muted); text-decoration: none; }
+      footer.site a:hover { color: var(--ink); }
+    </style>
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/">foodcostrescue</a>
+        <a class="btn" href="/#book">
+          Book a call
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <header class="article">
+        <p class="eyebrow">Research</p>
+        <h1>The real cost of distributor overcharges</h1>
+        <p class="dek">
+          Restaurants run on razor-thin margins, and food is the biggest cost an operator
+          can actually control. So why is the one number nobody checks — the supplier
+          invoice — also the easiest place to quietly lose thousands a year?
+        </p>
+        <div class="meta">
+          <span>foodcostrescue</span>
+          <span class="dot"></span>
+          <span>9 min read</span>
+          <span class="dot"></span>
+          <span>Industry data, sourced below</span>
+        </div>
+      </header>
+    </div>
+
+    <div class="wrap">
+      <figure class="hero-img">
+        <img
+          src="https://res.cloudinary.com/dz6kxumoo/image/upload/v1783290609/5e6c15798684ab0afbf869f884dd986c_a2qfda.jpg"
+          alt="An array of fresh proteins, produce, and pantry staples — the ingredients behind every restaurant invoice"
+        />
+      </figure>
+    </div>
+
+    <div class="wrap">
+      <article>
+        <p>
+          A restaurant is a low-margin business wearing a high-revenue costume. Industry
+          benchmarks put food cost at roughly <strong>28–35% of sales</strong>, and
+          <strong>prime cost</strong> (food plus labor) at
+          <strong>55–65%</strong> — which leaves net profit margins in the low single
+          digits, commonly cited around <strong>3–9%</strong>
+          (<a class="src" href="https://whipplewood.com/insights/financial-benchmarks-for-restaurants/" target="_blank" rel="noopener">restaurant financial benchmarks</a>).
+          When your entire profit is a few points of revenue, a few points of overcharge
+          on your largest cost line isn't a rounding error. It's the year.
+        </p>
+
+        <p>
+          Here's the uncomfortable part: most of that overcharge is invisible by design.
+          It doesn't arrive as one obvious mistake. It arrives as pennies — spread across
+          hundreds of line items, dozens of deliveries, and a pricing system you were
+          never meant to fully understand.
+        </p>
+
+        <div class="stats">
+          <div class="stat">
+            <div class="n">28–35%</div>
+            <div class="l">Food as a share of restaurant sales</div>
+          </div>
+          <div class="stat">
+            <div class="n">2–4%</div>
+            <div class="l">Of audited spend typically recovered in AP recovery audits</div>
+          </div>
+          <div class="stat">
+            <div class="n">1 in 3</div>
+            <div class="l">Supplier statements estimated to contain billing discrepancies</div>
+          </div>
+        </div>
+
+        <h2>Why you can't see it: how distributor pricing actually works</h2>
+        <p>
+          There is no public price list for foodservice. The same case of chicken can cost
+          two restaurants across the street from each other completely different amounts.
+          Prices are negotiated <strong>per account</strong> and built from product cost,
+          commodity swings, your order volume, delivery terms, and any contract or
+          group-purchasing agreement
+          (<a class="src" href="https://www.restaurantbusinessonline.com/financing/10-things-you-need-know-about-your-distributor" target="_blank" rel="noopener">Restaurant Business</a>).
+        </p>
+        <p>
+          Most broadline distributors price one of two ways:
+        </p>
+        <ul class="clean">
+          <li>
+            <strong>Cost-plus-fixed-fee</strong> — you pay the distributor's cost plus a
+            flat, static fee per case. When the underlying commodity price falls, your fee
+            shouldn't move — but is anyone checking that your cost actually fell with it?
+          </li>
+          <li>
+            <strong>Cost-plus-percentage</strong> — a markup calculated as a percentage of
+            the distributor's cost. A larger account should sit at a lower percentage; a
+            "street" account pays more
+            (<a class="src" href="https://www.restaurant365.com/blog/what-is-a-broadline-distributor/" target="_blank" rel="noopener">Restaurant365</a>).
+          </li>
+        </ul>
+        <p>
+          The models are reasonable. The problem is enforcement. The agreed markup lives in
+          a contract; the actual price lives on an invoice; and nobody on your staff has the
+          time — or the benchmark data — to check that the two still match, week after week.
+        </p>
+
+        <h2>Where the money actually leaks</h2>
+        <p>
+          Across the invoices we see, the same four patterns come up again and again. None
+          of them look like fraud. All of them cost you money.
+        </p>
+
+        <h3>1. Price creep</h3>
+        <p>
+          Line-item costs drift upward a few cents at a time, order after order — no
+          announcement, no flag on the invoice. Across hundreds of SKUs and dozens of weekly
+          deliveries, that quiet drift compounds into real money you never agreed to.
+        </p>
+
+        <h3>2. Lapsed contract rates</h3>
+        <p>
+          The negotiated rate you signed for usually has an expiry date. When it passes,
+          pricing silently reverts toward list. You keep ordering at the rate in your head
+          while paying the one on the invoice.
+        </p>
+
+        <h3>3. Unapplied rebates</h3>
+        <p>
+          If you buy through a group purchasing organization (GPO), many line items carry a
+          per-case or per-pound rebate — often paid out as a monthly or quarterly check
+          (<a class="src" href="https://www.restaurantbusinessonline.com/technology/gpo-101-what-are-gpos-how-do-they-work-how-can-they-help-save-food-costs" target="_blank" rel="noopener">GPO 101, Restaurant Business</a>).
+          Buying groups leverage collective volume to negotiate discounts individual
+          operators can't
+          (<a class="src" href="https://diningalliance.com/" target="_blank" rel="noopener">Dining Alliance</a>).
+          But a rebate you've earned only helps if someone reconciles every statement against
+          the terms. Unreconciled, it quietly stays in someone else's pocket.
+        </p>
+
+        <h3>4. Phantom fees</h3>
+        <p>
+          Fuel surcharges, delivery fees, and handling charges appear on invoices that were
+          never part of the deal. Individually they read like standard boilerplate. Together
+          they're a recurring tax on every single order.
+        </p>
+
+        <div class="callout">
+          These aren't exotic problems. In the broader world of corporate spend, recovery-audit
+          firms report that even well-run finance teams leak a measurable slice of spend to
+          exactly these causes — <strong>pricing errors, missed credits, and duplicate or
+          incorrect charges</strong>
+          (<a class="src" href="https://www.schgroup.com/insights/blog/risk/contract-compliance-audit/5-reasons-for-accounts-payable-overpayments-and-how-to-prevent-them/" target="_blank" rel="noopener">SC&amp;H Group</a>).
+        </div>
+
+        <h2>So how big is it, really?</h2>
+        <p>
+          The cleanest outside benchmark comes from accounts-payable recovery auditing — the
+          discipline of combing through a company's paid invoices to find and claw back
+          overcharges. Across industries, recovery-audit firms typically identify overpayments
+          worth a <strong>few percent of the spend they audit</strong>, and describe recovery
+          on the order of <strong>2–4% of audited spend</strong> on average, with individual
+          supplier relationships sometimes far higher
+          (<a class="src" href="https://www.prgx.com/guides/ap-recovery-audit-services-guide/" target="_blank" rel="noopener">PRGX recovery-audit guide</a>).
+        </p>
+        <p>
+          Restaurants are, if anything, <em>more</em> exposed than the average enterprise:
+          high transaction volume, volatile commodity pricing, complex contract terms, and no
+          dedicated procurement team watching the invoices. The leak is small per line and
+          large per year.
+        </p>
+
+        <h2>The math for a typical independent restaurant</h2>
+        <p>
+          Here's an illustrative worked example — your numbers will differ, but the structure
+          holds. Take an independent doing <strong>$1.2M</strong> a year in sales, with food
+          cost at 32% of revenue:
+        </p>
+
+        <div class="exwrap">
+          <table class="ex">
+            <thead>
+              <tr><th>Line</th><th class="num">Amount</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Annual revenue</td><td class="num">$1,200,000</td></tr>
+              <tr><td>Food cost @ 32%</td><td class="num">$384,000</td></tr>
+              <tr><td>Recoverable @ 2% (conservative)</td><td class="num">$7,680</td></tr>
+              <tr><td>Recoverable @ 4% (typical audit range)</td><td class="num">$15,360</td></tr>
+              <tr class="total"><td>Range back in your pocket / year</td><td class="num">$7,700–$15,400</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">
+          Illustrative only, using published AP-recovery-audit benchmarks applied to a typical
+          food-spend figure. It is not a guarantee of savings — actual recovery depends on your
+          distributor, contracts, and order mix.
+        </p>
+        <p>
+          For most independents, that range is the difference between a break-even year and a
+          profitable one — recovered from money that has <em>already left the account</em>.
+        </p>
+
+        <h2>What actually gets it back</h2>
+        <ul class="clean">
+          <li><strong>Line-item benchmarking.</strong> Compare every item against fair-market pricing for your region, mix, and volume — not a gut feeling about whether a number looks high.</li>
+          <li><strong>Contract-term enforcement.</strong> Check that the markup, rebates, and locked-in rates you signed for are the ones actually on the invoice.</li>
+          <li><strong>Rebate reconciliation.</strong> Match every earned rebate and credit against what was actually applied or paid out.</li>
+          <li><strong>Negotiation, on your behalf.</strong> Someone who isn't relying on the distributor for tomorrow's delivery makes the uncomfortable call.</li>
+          <li><strong>Ongoing monitoring.</strong> Pricing and terms drift, so a clean invoice today doesn't mean a clean one next month. The check has to keep running.</li>
+        </ul>
+
+        <div class="endcta">
+          <h2>Find out what you're overpaying</h2>
+          <p>Send us your last few invoices and we'll tell you exactly where the money is going.</p>
+          <a class="btn" href="/#book">
+            Book a 15-minute call
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="sources">
+          <h2>Sources &amp; further reading</h2>
+          <ol>
+            <li>Restaurant financial benchmarks (food cost, prime cost, net margin) — <a href="https://whipplewood.com/insights/financial-benchmarks-for-restaurants/" target="_blank" rel="noopener">WhippleWood CPAs</a>.</li>
+            <li>How broadline distributors price accounts; no public price list — <a href="https://www.restaurantbusinessonline.com/financing/10-things-you-need-know-about-your-distributor" target="_blank" rel="noopener">Restaurant Business Online</a>.</li>
+            <li>Cost-plus vs. cost-plus-percentage pricing explained — <a href="https://www.restaurant365.com/blog/what-is-a-broadline-distributor/" target="_blank" rel="noopener">Restaurant365</a>.</li>
+            <li>What GPOs are and how per-case rebates work — <a href="https://www.restaurantbusinessonline.com/technology/gpo-101-what-are-gpos-how-do-they-work-how-can-they-help-save-food-costs" target="_blank" rel="noopener">Restaurant Business Online, "GPO 101"</a>.</li>
+            <li>Restaurant group purchasing / rebate volume — <a href="https://diningalliance.com/" target="_blank" rel="noopener">Dining Alliance</a>.</li>
+            <li>AP recovery-audit recovery rates and overpayment magnitude — <a href="https://www.prgx.com/guides/ap-recovery-audit-services-guide/" target="_blank" rel="noopener">PRGX AP Recovery Audit Guide</a>.</li>
+            <li>Common causes of accounts-payable overpayments — <a href="https://www.schgroup.com/insights/blog/risk/contract-compliance-audit/5-reasons-for-accounts-payable-overpayments-and-how-to-prevent-them/" target="_blank" rel="noopener">SC&amp;H Group</a>.</li>
+          </ol>
+        </div>
+      </article>
+    </div>
+
+    <footer class="site">
+      <div class="wrap">
+        <span>&copy; <span id="yr">2026</span> foodcostrescue</span>
+        <span><a href="/">Home</a> &nbsp;·&nbsp; <a href="/#pricing">Pricing</a> &nbsp;·&nbsp; <a href="/#book">Book a call</a></span>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('yr').textContent = new Date().getFullYear()
+    </script>
+  </body>
+</html>
