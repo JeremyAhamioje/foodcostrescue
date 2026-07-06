@@ -38,7 +38,7 @@ export function Footer() {
                   key={label}
                   href={href}
                   aria-label={label}
-                  className="grid h-10 w-10 place-items-center border border-hairline text-ink-soft transition-colors hover:border-ink hover:text-ink"
+                  className="grid h-10 w-10 place-items-center rounded-lg border border-hairline text-ink-soft transition-colors hover:border-ink hover:text-ink"
                 >
                   <Icon className="h-[18px] w-[18px]" />
                 </a>
@@ -52,7 +52,7 @@ export function Footer() {
             </h3>
             <form
               onSubmit={(e) => e.preventDefault()}
-              className="mt-5 flex border border-hairline focus-within:border-ink"
+              className="mt-5 flex overflow-hidden rounded-lg border border-hairline focus-within:border-ink"
             >
               <label htmlFor="newsletter-email" className="sr-only">
                 Email address

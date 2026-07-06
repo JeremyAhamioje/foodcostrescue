@@ -47,17 +47,18 @@ export default {
       maxWidth: {
         content: '1360px',
       },
-      // Squared design language — every rounded-* utility resolves to 0.
+      // Softly-squared: a small, uniform-ish radius on rectangles; `full` kept
+      // so genuine circles (status dots, avatars) stay round.
       borderRadius: {
         none: '0px',
-        sm: '0px',
-        DEFAULT: '0px',
-        md: '0px',
-        lg: '0px',
-        xl: '0px',
-        '2xl': '0px',
-        '3xl': '0px',
-        full: '0px',
+        sm: '2px',
+        DEFAULT: '4px',
+        md: '5px',
+        lg: '6px',
+        xl: '8px',
+        '2xl': '10px',
+        '3xl': '12px',
+        full: '9999px',
       },
       boxShadow: {
         soft: '0 1px 2px rgba(15,23,42,0.04), 0 4px 16px rgba(15,23,42,0.06)',

@@ -118,7 +118,7 @@ export function Pricing() {
                 className={cn(
                   'flex flex-1 flex-col p-6 sm:p-7',
                   hi
-                    ? 'rounded-b-2xl bg-gradient-to-b from-slate-900 to-brand-950 shadow-lift ring-1 ring-white/10'
+                    ? 'rounded-b-2xl bg-gradient-to-b from-neutral-900 to-brand-950 shadow-lift ring-1 ring-white/10'
                     : 'rounded-2xl border border-hairline/70 bg-surface shadow-soft',
                 )}
               >

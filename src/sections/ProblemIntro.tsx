@@ -39,7 +39,7 @@ export function ProblemIntro() {
             </p>
             <a
               href="/the-real-cost-of-distributor-overcharges.html"
-              className="group mt-9 inline-flex items-center gap-2 bg-ink px-6 py-3 text-[15px] font-semibold text-canvas transition-transform hover:-translate-y-0.5"
+              className="group mt-9 inline-flex items-center gap-2 rounded-lg bg-ink px-6 py-3 text-[15px] font-semibold text-canvas transition-transform hover:-translate-y-0.5"
             >
               See how it adds up
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />

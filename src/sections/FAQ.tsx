@@ -122,7 +122,7 @@ export function FAQ() {
                   </span>
                   <span
                     className={cn(
-                      'grid h-8 w-8 shrink-0 place-items-center bg-ink text-surface transition-transform duration-300',
+                      'grid h-8 w-8 shrink-0 place-items-center rounded-md bg-ink text-surface transition-transform duration-300',
                       isOpen && 'rotate-45',
                     )}
                   >

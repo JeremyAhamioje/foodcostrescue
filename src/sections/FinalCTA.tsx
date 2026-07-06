@@ -19,8 +19,8 @@ const reviewRows = [
  */
 function ReviewCard() {
   return (
-    <div className="w-full max-w-sm bg-white text-slate-900 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.55)] ring-1 ring-black/5 dark:bg-slate-900 dark:text-white dark:ring-white/10">
-      <div className="flex items-center justify-between border-b border-slate-200 px-5 py-4 dark:border-slate-700">
+    <div className="w-full max-w-sm overflow-hidden rounded-xl bg-white text-slate-900 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.55)] ring-1 ring-black/5 dark:bg-neutral-900 dark:text-white dark:ring-white/10">
+      <div className="flex items-center justify-between border-b border-slate-200 px-5 py-4 dark:border-neutral-800">
         <span className="text-xs font-semibold uppercase tracking-[0.14em] text-slate-400">
           Invoice review
         </span>
@@ -29,7 +29,7 @@ function ReviewCard() {
         </span>
       </div>
 
-      <div className="divide-y divide-slate-100 dark:divide-slate-800">
+      <div className="divide-y divide-slate-100 dark:divide-neutral-800">
         {reviewRows.map((r) => (
           <div
             key={r.item}
@@ -44,7 +44,7 @@ function ReviewCard() {
                 'pr-4',
                 r.flagged
                   ? 'font-medium text-slate-900 dark:text-white'
-                  : 'text-slate-600 dark:text-slate-300',
+                  : 'text-slate-600 dark:text-neutral-300',
               )}
             >
               {r.item}
@@ -61,7 +61,7 @@ function ReviewCard() {
         ))}
       </div>
 
-      <div className="flex items-center justify-between border-t border-slate-200 bg-slate-50 px-5 py-4 dark:border-slate-700 dark:bg-slate-800/50">
+      <div className="flex items-center justify-between border-t border-slate-200 bg-slate-50 px-5 py-4 dark:border-neutral-800 dark:bg-neutral-800/60">
         <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wide text-emerald-600 dark:text-emerald-400">
           <TrendingUp className="h-3.5 w-3.5" />
           Recoverable / year

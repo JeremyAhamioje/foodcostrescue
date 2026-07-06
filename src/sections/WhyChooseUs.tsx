@@ -88,7 +88,7 @@ export function WhyChooseUs() {
       >
         {pillars.map(({ icon: Icon, tile, title, body }) => (
           <motion.div key={title} variants={staggerItem} className="flex flex-col">
-            <div className={cn('mb-5 grid h-12 w-12 place-items-center', tile)}>
+            <div className={cn('mb-5 grid h-12 w-12 place-items-center rounded-lg', tile)}>
               <Icon className="h-6 w-6" strokeWidth={2} />
             </div>
             <h3 className="text-lg font-semibold leading-snug text-ink">{title}</h3>

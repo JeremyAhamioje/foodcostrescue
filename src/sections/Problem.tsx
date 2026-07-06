@@ -127,7 +127,7 @@ export function Problem() {
               </div>
               <a
                 href="/the-real-cost-of-distributor-overcharges.html"
-                className="group/btn mt-auto inline-flex items-center gap-1.5 self-start bg-brand-600 px-4 py-2 text-[13px] font-semibold text-white shadow-soft transition-colors hover:bg-brand-700"
+                className="group/btn mt-auto inline-flex items-center gap-1.5 self-start rounded-lg bg-brand-600 px-4 py-2 text-[13px] font-semibold text-white shadow-soft transition-colors hover:bg-brand-700"
               >
                 Learn more
                 <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover/btn:translate-x-0.5" />

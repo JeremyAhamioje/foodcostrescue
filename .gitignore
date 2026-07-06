@@ -13,3 +13,6 @@ yarn-error.log*
 
 # Stray screenshots at project root
 /*.png
+
+# Deliverable docs (not part of the app source)
+*.docx
